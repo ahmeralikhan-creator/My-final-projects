@@ -1,0 +1,69 @@
+body {
+font-family: Arial, Helvetica, sans-serif;
+margin: 0;
+padding: 0;
+background: #f2f2f2;
+}
+header {
+background: #003366;
+color: white;
+padding: 15px 30px;
+}
+header h1 {
+    padding-top: 0cap;
+margin: 0;
+}
+nav {
+    padding: auto;;
+background: #005599;
+padding: 10px 20px;
+display: flex;
+gap: 20px;
+}
+nav a {
+    padding-bottom: 0%;
+color: white;
+text-decoration: none;
+font-weight: bold;
+}
+nav a:hover {
+    padding-top: 0cap;
+text-decoration: underline;
+}
+.hero {
+background: url('https://media.licdn.com/dms/image/v2/C4D1BAQF2QofATuCTgw/company-background_10000/company-background_10000/0/1583332688891/mehran_university_of_engineering_and_technology_pakistan_cover?e=2147483647&v=beta&t=jaddCD1sg4KCjrF1LtHm_MhooV1UPC4HJcYfgRPzH1E');
+background-size: cover;
+background-position: center;
+height: 400px;
+display: flex;
+align-items: center;
+justify-content: center;
+color: rgb(0, 0, 0);
+text-shadow: 2px 2px 5px rgb(245, 245, 245);
+font-size: 30px;
+}
+.content {
+padding: 30px;
+text-align: center;
+}
+.cards {
+    background-color: rgba(253, 254, 255, 0.456);
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 20px;
+margin-top: 30px;
+}
+.card {
+    background-color: rgba(148, 148, 148, 0.288);
+background: rgb(96, 205, 245);
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 0 8px rgba(0,0,0,0.2);
+}
+footer {
+background: #003366;
+text-align: center;
+color: white;
+padding: 15px;
+margin-top: 30px;
+}
